@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="produtos.css">
+    <body>
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <h1>Auto Bike</h1>
+                <p>Motos Esportivas Premium</p>
+            </div>
+            <div class="header-main">
+                <div class="containerr">
+                    <div class="header-content">
+    
+                        <img src="logo.png" alt="Auto Bike" class="logo-img">
+                        
+                        <nav class="nav-desktop">
+                            <button class="nav-link" onclick="navigateTo('home')" data-page="home">Início</button>
+                            <button class="nav-link" onclick="navigateTo('products')" data-page="products">Produtos</button>
+                            <button class="nav-link" onclick="navigateTo('search')" data-page="search">Buscar</button>
+                            <button class="nav-link" onclick="navigateTo('about')" data-page="about">Quem Somos</button>
+                            <button class="nav-link" onclick="navigateTo('contact')" data-page="contact">Contato</button>
+                        </nav>
+                        
+                        <div class="search-bar">
+                            <input type="text" placeholder="Buscar motos..." class="search-input">
+                            <i class="fas fa-search search-icon"></i>
+                        </div>
+                        
+                        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+    
+        <!-- Main Content -->
+        <main class="main">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Nossa Coleção</h2>
+                    <p>Descubra nossa seleção exclusiva de motos esportivas das melhores marcas do mundo. Performance, design e tecnologia em cada modelo.</p>
+                </div>
+    
+                <!-- Products Grid -->
+                <div class="products-grid">
+                    <!-- Yamaha YZF-R1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="Yamaha-YZF-R1-2025.webp" alt="Yamaha YZF-R1">
+                            <div class="product-badge">Yamaha</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Yamaha YZF-R1</div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Cilindradas:</span>
+                                    <span class="spec-value">998cc</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Potência:</span>
+                                    <span class="spec-value">200 CV</span>
+                                </div>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">R$ 85.000</span>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Honda CBR1000RR-R -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="hce1_06112019_2798_960_720.jpg" alt="Honda CBR1000RR-R Fireblade">
+                            <div class="product-badge">Honda</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Honda CBR1000RR-R Fireblade</div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Cilindradas:</span>
+                                    <span class="spec-value">1000cc</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Potência:</span>
+                                    <span class="spec-value">214 CV</span>
+                                </div>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">R$ 95.000</span>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Kawasaki Ninja ZX-10R -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="Kawasaki_Ninja_ZX-10_ABS_(KRT_Edition)_at_the_Tokyo_Motor_Show_2015-2.jpg" alt="Kawasaki Ninja ZX-10R">
+                            <div class="product-badge">Kawasaki</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Kawasaki Ninja ZX-10R</div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Cilindradas:</span>
+                                    <span class="spec-value">998cc</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Potência:</span>
+                                    <span class="spec-value">203 CV</span>
+                                </div>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">R$ 78.000</span>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Suzuki GSX-R1000R -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="gsx-r1000r-abre.jpg.webp" alt="Suzuki GSX-R1000R">
+                            <div class="product-badge">Suzuki</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Suzuki GSX-R1000R</div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Cilindradas:</span>
+                                    <span class="spec-value">999cc</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Potência:</span>
+                                    <span class="spec-value">199 CV</span>
+                                </div>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">R$ 72.000</span>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Ducati Panigale V4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="arw55r0wkzmncsozry20g04d5.jpg" alt="Ducati Panigale V4">
+                            <div class="product-badge">Ducati</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Ducati Panigale V4</div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Cilindradas:</span>
+                                    <span class="spec-value">1103cc</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Potência:</span>
+                                    <span class="spec-value">214 CV</span>
+                                </div>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">R$ 120.000</span>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- BMW S1000RR -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="13621.webp" alt="BMW S1000RR">
+                            <div class="product-badge">BMW</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">BMW S1000RR</div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Cilindradas:</span>
+                                    <span class="spec-value">999cc</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Potência:</span>
+                                    <span class="spec-value">207 CV</span>
+                                </div>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">R$ 110.000</span>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Aprilia RSV4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="Aprilia_RSV4_wallimage_1920x1440_1.webp" alt="Aprilia RSV4 1100 Factory">
+                            <div class="product-badge">Aprilia</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Aprilia RSV4 1100 Factory</div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Cilindradas:</span>
+                                    <span class="spec-value">1077cc</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Potência:</span>
+                                    <span class="spec-value">217 CV</span>
+                                </div>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">R$ 130.000</span>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- KTM RC 390 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="KTM-RC-390-2022-6.jpg" alt="KTM RC 390">
+                            <div class="product-badge">KTM</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">KTM RC 390</div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Cilindradas:</span>
+                                    <span class="spec-value">373cc</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Potência:</span>
+                                    <span class="spec-value">44 CV</span>
+                                </div>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">R$ 35.000</span>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Triumph Daytona -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="triumph-daytona-moto2-765-limited-edition-2.jpg" alt="Triumph Daytona 765">
+                            <div class="product-badge">Triumph</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Triumph Daytona 765</div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Cilindradas:</span>
+                                    <span class="spec-value">765cc</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Potência:</span>
+                                    <span class="spec-value">128 CV</span>
+                                </div>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">R$ 65.000</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2025 Auto Bike. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+    </body>
+    </html>
